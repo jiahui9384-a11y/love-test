@@ -1,0 +1,77 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@300;400;600&family=Noto+Sans+SC:wght@300;400;500&display=swap');
+
+:root {
+    --primary-color: #d4a3b3;
+    --text-main: #333333;
+    --text-muted: #7a7a7a;
+    --bg-card: rgba(255, 255, 255, 0.85);
+}
+
+body {
+    font-family: 'Noto Sans SC', sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%);
+    background-attachment: fixed;
+}
+
+h1, h2, h3, .serif {
+    font-family: 'Noto Serif SC', serif;
+}
+
+.glass-card {
+    background: var(--bg-card);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.6);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.05);
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #e6b8c5 0%, #c48b9f 100%);
+    color: white;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(196, 139, 159, 0.3);
+}
+
+.btn-primary:active {
+    transform: scale(0.98);
+    box-shadow: 0 2px 8px rgba(196, 139, 159, 0.2);
+}
+
+.option-btn {
+    background: rgba(255, 255, 255, 0.7);
+    border: 1px solid rgba(212, 163, 179, 0.3);
+    color: var(--text-main);
+    transition: all 0.2s ease;
+}
+
+.option-btn:active, .option-btn.selected {
+    background: rgba(212, 163, 179, 0.15);
+    border-color: rgba(212, 163, 179, 0.8);
+    transform: translateY(-2px);
+}
+
+.fade-in {
+    animation: fadeIn 0.6s ease forwards;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.progress-bar-fill {
+    transition: width 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Custom Scrollbar for results */
+::-webkit-scrollbar {
+    width: 4px;
+}
+::-webkit-scrollbar-track {
+    background: transparent;
+}
+::-webkit-scrollbar-thumb {
+    background: #d4a3b3;
+    border-radius: 4px;
+}
